@@ -16,6 +16,7 @@ Welcome to the OculusRiftHacking wiki!
 * [Head Pose Estimation (AAM + POSIT)](http://www.youtube.com/watch?v=hbakoSSJz5c)
 * Existing Projects
   * [Linuxtrack](https://code.google.com/p/linux-track/)
+  * [RPG Monocular Pose Estimator](https://github.com/uzh-rpg/rpg_monocular_pose_estimator)
   * [FreeTrack](http://en.wikipedia.org/wiki/FreeTrack)
     * https://github.com/PeterN/freetrack/tree/master/Freetrack
   * [Opengazer](http://www.inference.phy.cam.ac.uk/opengazer/)

@@ -16,6 +16,7 @@ Welcome to the OculusRiftHacking wiki!
 * [Head Pose Estimation (AAM + POSIT)](http://www.youtube.com/watch?v=hbakoSSJz5c)
 * Existing Projects
   * [FreeTrack](http://en.wikipedia.org/wiki/FreeTrack)
+    * https://github.com/PeterN/freetrack/tree/master/Freetrack
   * [Opengazer](http://www.inference.phy.cam.ac.uk/opengazer/)
   * [6dofhead](https://code.google.com/p/ehci/wiki/6dofhead)
   * [ofxFaceTracker](https://github.com/kylemcdonald/ofxFaceTracker)

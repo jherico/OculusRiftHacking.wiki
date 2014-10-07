@@ -12,14 +12,22 @@ Tracking official comments, releases, release dates etc by Oculus VR.
 [cybereality » Tue Sep 30, 2014 3:52 pm](https://developer.oculusvr.com/forums/viewtopic.php?f=20&t=10939&start=180#p200041)
 > ... Linux is still being worked on but I don't have an ETA at the moment.
 
+**2014-09-19-2014-09-20 [Oculus Connect](https://www.oculus.com/connect/)**
+
 [cybereality » Mon Sep 08, 2014 2:05 pm](https://developer.oculusvr.com/forums/viewtopic.php?f=20&t=10939&start=160#p187749)
 > The Linux SDK is being worked on, we haven't abandoned it. Everyone here is busy getting ready for Oculus Connect, so the bandwidth is spread pretty thin. Once the event is over, people on the team should have some time to dedicate to get this out the door. Sorry for the delay.
 
+**2014-09-04 [SDK 0.4.2 (Win, Mac)](https://developer.oculusvr.com/?action=hist&ver=21)**
+
 [gypsy816 » Fri Aug 22, 2014 1:53 pm](https://developer.oculusvr.com/forums/viewtopic.php?f=20&t=12972&p=175199#p175275)
 > The old SDK might not support Linux currently but we're working to implement it in a future update.
+
+**2014-08-11 [SDK 0.4.1 (Win, Mac)](https://developer.oculusvr.com/?action=hist&ver=20)**
 
 [cybereality » Mon Jul 28, 2014 4:26 pm](https://developer.oculusvr.com/forums/viewtopic.php?f=20&t=10939&start=20#p149036)
 > OSX is actually fairly close to being ready. Linux may be a little further out. Sorry I can't be more specific.
 
 [cybereality » Sat Jul 26, 2014 6:57 pm](https://developer.oculusvr.com/forums/viewtopic.php?f=20&t=10939#p146994)
 > Yes, other platforms are in the works. It was just important to get the SDK out for the DK2 launch, which is why Windows came out first. However, we have not forgotten about Mac and Linux. Unfortunately I don't have an ETA to when they will be ready.
+
+**2014-07-24 [SDK 0.4.0 (Win)](https://developer.oculusvr.com/?action=hist&ver=19)**

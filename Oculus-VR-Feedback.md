@@ -31,3 +31,5 @@ Tracking official comments, releases, release dates etc by Oculus VR.
 > Yes, other platforms are in the works. It was just important to get the SDK out for the DK2 launch, which is why Windows came out first. However, we have not forgotten about Mac and Linux. Unfortunately I don't have an ETA to when they will be ready.
 
 **2014-07-24 [SDK 0.4.0 (Win)](https://developer.oculusvr.com/?action=hist&ver=19)**
+
+**2014-07-24 [DK2 Shipped](http://www.reddit.com/r/oculus/comments/2bm1w9/dk2_shipped_confirmation/)**

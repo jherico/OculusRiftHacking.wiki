@@ -15,6 +15,7 @@ Welcome to the OculusRiftHacking wiki!
 * [Wikipedia: 3D pose estimation](http://en.wikipedia.org/wiki/3D_pose_estimation)
 * [Head Pose Estimation (AAM + POSIT)](http://www.youtube.com/watch?v=hbakoSSJz5c)
 * Existing Projects
+  * [Linuxtrack](https://code.google.com/p/linux-track/)
   * [FreeTrack](http://en.wikipedia.org/wiki/FreeTrack)
     * https://github.com/PeterN/freetrack/tree/master/Freetrack
   * [Opengazer](http://www.inference.phy.cam.ac.uk/opengazer/)

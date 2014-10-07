@@ -1,0 +1,25 @@
+Tracking official comments, releases, release dates etc by Oculus VR.
+
+[brantlew » Fri Oct 03, 2014 3:19 pm](https://developer.oculusvr.com/forums/viewtopic.php?f=20&t=15318#p201719)
+> ... I suspect the official Linux release will be out much sooner than a reverse-engineering of the tracking algorithm could be completed.
+
+[cybereality » Fri Oct 03, 2014 1:56 pm](https://developer.oculusvr.com/forums/viewtopic.php?f=20&t=15318#p201687)
+> I can't promise it will be in the next SDK release, but good progress is being made and it should be coming soon.
+
+[cybereality » Fri Oct 03, 2014 1:46 pm](https://developer.oculusvr.com/forums/viewtopic.php?f=20&t=15318#p201680)
+> I don't want to stop you guys, but I'll be willing to bet the Linux SDK will come out long before you figure this out on your own. But please, if you want to hack away, go ahead.
+
+[cybereality » Tue Sep 30, 2014 3:52 pm](https://developer.oculusvr.com/forums/viewtopic.php?f=20&t=10939&start=180#p200041)
+> ... Linux is still being worked on but I don't have an ETA at the moment.
+
+[cybereality » Mon Sep 08, 2014 2:05 pm](https://developer.oculusvr.com/forums/viewtopic.php?f=20&t=10939&start=160#p187749)
+> The Linux SDK is being worked on, we haven't abandoned it. Everyone here is busy getting ready for Oculus Connect, so the bandwidth is spread pretty thin. Once the event is over, people on the team should have some time to dedicate to get this out the door. Sorry for the delay.
+
+[gypsy816 » Fri Aug 22, 2014 1:53 pm](https://developer.oculusvr.com/forums/viewtopic.php?f=20&t=12972&p=175199#p175275)
+> The old SDK might not support Linux currently but we're working to implement it in a future update.
+
+[cybereality » Mon Jul 28, 2014 4:26 pm](https://developer.oculusvr.com/forums/viewtopic.php?f=20&t=10939&start=20#p149036)
+> OSX is actually fairly close to being ready. Linux may be a little further out. Sorry I can't be more specific.
+
+[cybereality » Sat Jul 26, 2014 6:57 pm](https://developer.oculusvr.com/forums/viewtopic.php?f=20&t=10939#p146994)
+> Yes, other platforms are in the works. It was just important to get the SDK out for the DK2 launch, which is why Windows came out first. However, we have not forgotten about Mac and Linux. Unfortunately I don't have an ETA to when they will be ready.

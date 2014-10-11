@@ -8,8 +8,9 @@ Welcome to the OculusRiftHacking wiki!
 * 2014-7-25 [oculus: Lets make a SDK 0.4 Linux nagging thread!](https://developer.oculusvr.com/forums/viewtopic.php?f=20&t=10939)
 
 # Rift Documentation
-* 2014-10-05 [Doc Ok: Hacking the Oculus Rift DK2](http://doc-ok.org/?p=1095)
-* 2014-05-02 [Dov Katz (Oculus VR) Position Tracking](http://www.youtube.com/watch?v=dxbh-TM5yNc#t=1638)
+* 2014-10-11 [Doc Ok: Hacking the Oculus Rift DK2, part II](http://doc-ok.org/?p=1124) - LED constellation tracking details
+* 2014-10-05 [Doc Ok: Hacking the Oculus Rift DK2](http://doc-ok.org/?p=1095) - basic HID/init protocols
+* 2014-05-02 [Dov Katz (Oculus VR) Position Tracking](http://www.youtube.com/watch?v=dxbh-TM5yNc#t=1638) - general theory on Oculus positional tracking approach
 
 # 3D Pose Estimation
 * [Wikipedia: 3D pose estimation](http://en.wikipedia.org/wiki/3D_pose_estimation)

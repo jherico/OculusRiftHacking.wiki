@@ -11,15 +11,3 @@ Welcome to the OculusRiftHacking wiki!
 * 2014-10-11 [Doc Ok: Hacking the Oculus Rift DK2, part II](http://doc-ok.org/?p=1124) - LED constellation tracking details
 * 2014-10-05 [Doc Ok: Hacking the Oculus Rift DK2](http://doc-ok.org/?p=1095) - basic HID/init protocols
 * 2014-05-02 [Dov Katz (Oculus VR) Position Tracking](http://www.youtube.com/watch?v=dxbh-TM5yNc#t=1638) - general theory on Oculus positional tracking approach
-
-# 3D Pose Estimation
-* [Wikipedia: 3D pose estimation](http://en.wikipedia.org/wiki/3D_pose_estimation)
-* [Head Pose Estimation (AAM + POSIT)](http://www.youtube.com/watch?v=hbakoSSJz5c)
-* Existing Projects
-  * [Linuxtrack](https://code.google.com/p/linux-track/)
-  * [RPG Monocular Pose Estimator](https://github.com/uzh-rpg/rpg_monocular_pose_estimator)
-  * [FreeTrack](http://en.wikipedia.org/wiki/FreeTrack)
-    * https://github.com/PeterN/freetrack/tree/master/Freetrack
-  * [Opengazer](http://www.inference.phy.cam.ac.uk/opengazer/)
-  * [6dofhead](https://code.google.com/p/ehci/wiki/6dofhead)
-  * [ofxFaceTracker](https://github.com/kylemcdonald/ofxFaceTracker)

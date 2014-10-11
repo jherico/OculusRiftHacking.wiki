@@ -7,5 +7,6 @@
 
 # Rift Documentation
 * 2014-10-11 [Doc Ok: Hacking the Oculus Rift DK2, part II](http://doc-ok.org/?p=1124) - LED constellation tracking details
+* 2014-10-08 [Reverse Engineering the Oculus Rift DK2 Provides Brilliant Insight into Inner Workings](http://www.roadtovr.com/reverse-engineering-oculus-rift-dk2-positional-tracking-camera-linux-sdk/) - summary/links to WIP
 * 2014-10-05 [Doc Ok: Hacking the Oculus Rift DK2](http://doc-ok.org/?p=1095) - basic HID/init protocols
 * 2014-05-02 [Dov Katz (Oculus VR) Position Tracking](http://www.youtube.com/watch?v=dxbh-TM5yNc#t=1638) - general theory on Oculus positional tracking approach

@@ -16,3 +16,8 @@
   * See also: https://github.com/jherico/OculusRiftHacking/wiki/Pose-Estimation
 * TODO: Sensor Fusion
   * https://github.com/jherico/OculusRiftHacking/wiki/Sensor-Fusion
+
+Production drivers:
+* Single daemon incorporating code? w/ JSON and binary (msgpack? capnproto? zmq?) endpoints/interface
+* Static compilation of CV/math dependencies?
+* Install scripts for Debian/Ubuntu/Fedora?

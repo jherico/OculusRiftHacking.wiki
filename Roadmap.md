@@ -12,7 +12,7 @@
   * http://doc-ok.org/?p=1124
   * (Done but not relased)
 * IN PROGRESS: Pose Estimation
-  * https://twitter.com/okreylos/status/522221887238066176
+  * http://doc-ok.org/?p=1138
   * See also: https://github.com/jherico/OculusRiftHacking/wiki/Pose-Estimation
 * TODO: Sensor Fusion
   * https://github.com/jherico/OculusRiftHacking/wiki/Sensor-Fusion

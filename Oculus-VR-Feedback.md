@@ -1,5 +1,8 @@
 Tracking official comments, releases, release dates etc by Oculus VR.
 
+[brantlew » Wed Oct 15, 2014 8:07 am](https://developer.oculusvr.com/forums/viewtopic.php?f=20&t=15318&start=20#p206913)
+> Nice job. This project is going about 10x as fast as I would have imagined.
+
 [brantlew » Fri Oct 03, 2014 3:19 pm](https://developer.oculusvr.com/forums/viewtopic.php?f=20&t=15318#p201719)
 > ... I suspect the official Linux release will be out much sooner than a reverse-engineering of the tracking algorithm could be completed.
 

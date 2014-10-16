@@ -1,5 +1,8 @@
 Tracking official comments, releases, release dates etc by Oculus VR.
 
+[brantlew » Wed Oct 15, 2014 2:37 pm ](https://developer.oculusvr.com/forums/viewtopic.php?f=20&t=15318&start=20#p207172)
+> Anyway, the official Linux build is still coming soon - delayed along with the SDK mostly by non-technical scheduling, prioritization, and logistical issues of which I can't get into. But as opposed to previous releases we now have dedicated staff that concentrate on Linux and we have relationships with major distros to negotiate kernel fixes/compatibilities so I expect the upcoming release will be quite comprehensive.
+
 [brantlew » Wed Oct 15, 2014 8:07 am](https://developer.oculusvr.com/forums/viewtopic.php?f=20&t=15318&start=20#p206913)
 > Nice job. This project is going about 10x as fast as I would have imagined.
 

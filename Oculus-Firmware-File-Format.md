@@ -27,7 +27,7 @@ All numbers are stored in Little-Endian byte order (LSB first).
 
 ## DK2 HMD Firmware Infos
 
-### Incomplete Memory Map
+### Memory Map (incomplete)
 |Start Address|End Address|Name|
 |-------------|-----------|----|
 |0x08000000|0x0801FFFF|Flash|
@@ -37,14 +37,13 @@ All numbers are stored in Little-Endian byte order (LSB first).
 
 ### Mapping the Firmware Image into the address space
 
-The DK2 image needs to be mapped into the Flash section:
+The DK2 firmware needs to be mapped into the address range `0x08004000`-`0x0801FFFF`.
+It contains an standard ARM interrupt vector table in `0x08004000`-`0x080040F3` directly followed by code (and data).
 
-|Image Start|Image End|Memory Start|Memory End|Description|
-|-----------|---------|------------|----------|-----------|
-|0x00|0xF3|0x08000000|0x080000F3|Interrupt Vector Table|
-|0xF4|0x1BFFF|0x080040F4|0x0801FFFF|Code and Data|
+Since the interrupt vector table must reside at `0x08000000` (aliased to `0x00000000`) at power-up there must be 
+another interrupt vector table and code in the lower part of the flash memory (`0x08000000`-`0x08003FFF`).
+This memory range is however not included in the firmware file and is **probably** some factory pre-loaded USB bootloader that jumps to the address stored in `0x08004004` (reset interrupt).
+The firmware code then corrects the interrupt vector table offset register of the ARM core to point to `0x08004000`.
 
-The file format doesn't specify this info for some reason so I had to manually align the interrupt vectors with the corresponding handler functions.
-
-The interrupt vectors have their one bit set to signal that the handler function uses the "Thumb" instruction set. If your disassembler doesn't handle this you will need to subtract 1 from all non-zero interrupt vectors.
+The interrupt vectors have their first bit set to 1 to signal that the handler function uses the "Thumb" instruction set. If your disassembler doesn't handle this you will need to subtract 1 from all non-zero interrupt vectors.
 The first 4 bytes are not an interrupt vector! They are the initial value of the stack pointer (top of stack).

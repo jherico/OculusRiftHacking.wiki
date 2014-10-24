@@ -1,4 +1,5 @@
 # Ongoing Discussion
+* 2014-10-24 [reddit: Oculus Rift SDK 0.4.3 released, including support for Linux and Unity Free](http://www.reddit.com/r/oculus/comments/2k7u52/oculus_rift_sdk_043_released_including_support/)
 * 2014-10-05 [reddit: What a bunch of redditors found out about the Rift DK2's internals over the weekend](http://www.reddit.com/r/oculus/comments/2iepzw/what_a_bunch_of_redditors_found_out_about_the/)
 * 2014-10-03 [reddit: Call for help for producing a Linux SDK](http://www.reddit.com/r/oculus/comments/2i7ujy/call_for_help_for_producing_a_linux_sdk/)
 * 2014-10-03 [oculus: Linux 'putting your money where your mouth is' thread...

@@ -1,5 +1,9 @@
 Tracking official comments, releases, release dates etc by Oculus VR.
 
+shaver on reddit: [Oculus Rift SDK 0.4.3 released, including support for Linux and Unity Free](http://www.reddit.com/r/oculus/comments/2k7u52/oculus_rift_sdk_043_released_including_support/)
+
+**2014-10-24 [SDK 0.4.3 (Win, Mac Linux)](https://developer.oculusvr.com/?action=hist&ver=21)**
+
 [brantlew » Wed Oct 15, 2014 2:37 pm ](https://developer.oculusvr.com/forums/viewtopic.php?f=20&t=15318&start=20#p207172)
 > Anyway, the official Linux build is still coming soon - delayed along with the SDK mostly by non-technical scheduling, prioritization, and logistical issues of which I can't get into. But as opposed to previous releases we now have dedicated staff that concentrate on Linux and we have relationships with major distros to negotiate kernel fixes/compatibilities so I expect the upcoming release will be quite comprehensive.
 
